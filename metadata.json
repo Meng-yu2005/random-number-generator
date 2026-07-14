@@ -1,0 +1,6 @@
+{
+  "name": "Random Number Generator",
+  "description": "A clean, highly precise, and beautiful tool for generating random numbers, rolling dice, and tossing coins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
